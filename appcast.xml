@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>MyCodeFly</title>
         <sparkle:bundleIdentifier>local.codefly.TaskMonitor</sparkle:bundleIdentifier>
         <item>
-            <title>0.2.0</title>
-            <pubDate>Fri, 18 Dec 2026 09:10:28 +0000</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <title>0.3.0</title>
+            <pubDate>Mon, 21 Dec 2026 09:50:39 +0000</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/YuXilong/MyCodeFly-Updates/main/MyCodeFly-0.2.0.dmg" length="7522552" type="application/octet-stream" sparkle:edSignature="vK7WY+bO1Y6lsMl1dQ4p6WV3jaqzLjgArke2vy41XqXTjrQkvxC6jhLN4LuO2ggICl3MU9SfHWYDKWRqNe0YCA=="></enclosure>
+            <enclosure url="https://raw.githubusercontent.com/YuXilong/MyCodeFly-Updates/main/MyCodeFly-0.3.0.dmg" length="7672569" type="application/octet-stream" sparkle:edSignature="JqLFHpIA0YZG4EuXq2N1BOMtwouy6e4EB/UYTdcedGKZXbX+GcKECyA45/uOae9pgCUjfJVG1ST/9Arssgn2Cw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: u8SxdnlMQvOyq9jg4N3aIw41meir7kxZA0JK3mtcEFQJxjBOKwQGf+tVFfwYtx0ev3TvB3KHZBc31+thLea7Ag==
+edSignature: Fd/R455xM1yWqXScJR/wO04sSGmLlnmNRO5kB3lGQ9H2fYmdCBG/3/VD93iY2utl2jEEJuGM0OO9mV8C4bXaDQ==
 length: 1134
 -->
